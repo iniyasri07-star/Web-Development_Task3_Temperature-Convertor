@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TempAura | Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="card">
+  <h1>TempAura 🌡️</h1>
+  <p class="subtitle">Smart Temperature Converter</p>
+
+  <input type="number" id="tempInput" placeholder="Enter temperature" oninput="convert()">
+
+  <select id="unit" onchange="convert()">
+    <option value="celsius">Celsius (°C)</option>
+    <option value="fahrenheit">Fahrenheit (°F)</option>
+    <option value="kelvin">Kelvin (K)</option>
+  </select>
+
+  <div class="thermo">
+    <div class="thermo-fill" id="thermoFill"></div>
+  </div>
+
+  <div class="result" id="result">Start typing 🌸</div>
+  <div class="mood" id="mood"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
